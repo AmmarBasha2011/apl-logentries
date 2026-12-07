@@ -2,7 +2,7 @@
   "name": "logentries",
   "package": "Logentries",
   "version": "1.0.0",
-  "title": "مكتبة logentries — مكتبة logentries للغة APL للغة APL",
+  "title": "مكتبة logentries للغة APL",
   "description": "مكتبة logentries للغة APL. كلمات عربية للغة APL تلف حزمة logentries.",
   "entry": "logentries_funcs.py",
   "license": "PSF-2.0",
